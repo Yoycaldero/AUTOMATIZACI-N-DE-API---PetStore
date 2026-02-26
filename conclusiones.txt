@@ -1,0 +1,8 @@
+CONCLUSIONES Y HALLAZGOS
+
+- Se completó con éxito la automatización del flujo solicitado: Creación (POST), Consulta (GET),
+ Actualización (PUT) y Filtrado por estatus.
+- Hallazgo técnico: Se identificó que la API de PetStore requiere el envío de objetos completos en las 
+peticiones PUT para evitar la pérdida de datos en campos como 'photoUrls'.
+- Herramientas: Se seleccionó Cypress.io debido a su agilidad para pruebas de servicios REST y su capacidad
+ de realizar validaciones de integridad de datos de forma nativa.

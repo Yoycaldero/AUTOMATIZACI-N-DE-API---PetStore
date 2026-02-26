@@ -1,0 +1,8 @@
+{
+  "id": 20044,
+  "name": "Snoopy",
+  "status": "available",
+  "updatedName": "PruebaSnoopy Editado",
+  "updatedStatus": "sold",
+  "photoUrls": ["https://example.com/snoopy.jpg"]
+}
